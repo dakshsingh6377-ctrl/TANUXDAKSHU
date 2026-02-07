@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tanuuuu ❤️ Dakshuuu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff6a88,#ff99ac);
+    font-family:'Poppins', sans-serif;
+    color:white;
+    text-align:center;
+}
+
+.card{
+    background:rgba(255,255,255,0.22);
+    padding:45px 50px;
+    border-radius:28px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+    max-width:900px;
+    width:90%;
+    animation:fadeIn 1.2s ease;
+}
+
+h1{font-size:2.4rem;}
+h2{margin-top:20px;}
+
+.message{
+    max-width:700px;
+    margin:30px auto 40px auto;
+    font-size:1.1rem;
+    line-height:1.9;
+}
+
+button{
+    padding:14px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:35px;
+    margin:14px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.yes{
+    background:white;
+    color:#ff4b6e;
+    font-weight:600;
+}
+.yes:hover{transform:scale(1.1);}
+
+.no{
+    background:#ff4b6e;
+    color:white;
+    position:absolute;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<div class="card">
+  <h1>Hey Tanuuuu 💖</h1>
+  <p><strong>My Shoniiii 🫶</strong></p>
+  <p><strong>My Miceyyyy 💕</strong></p>
+
+  <h2>Will you be my Valentine? 💘</h2>
+
+  <button class="yes" onclick="yesClick()">YES 😍</button>
+  <button class="no" onmouseover="moveNo()">NO 🙃</button>
+</div>
+
+<script>
+function yesClick(){
+  document.body.innerHTML = `
+    <div class="card">
+      <h1>YAY 💖🥹</h1>
+      <h2>TANUUU + DAKSHUUU = ❤️</h2>
+
+      <div class="message">
+        I swear Tanu, I am a grateful guy to have you as my girl.<br>
+        Ahhhh shona, I just love you with all my heart.<br>
+        You are the only thing that truly feels mine.
+        <br><br>
+        I know there have been mistakes and bewakoofi from my side,<br>
+        but shona, I love you the most.<br>
+        I want to spend my entire life with you.<br>
+        I want to face every situation and every phase together,<br>
+        as a strong couple.
+        <br><br>
+        You are my first priority.<br>
+        I know words alone don’t prove anything,<br>
+        but jaan, one day you will <em>feel</em> it from my side.<br>
+        I promise to give my everything for <strong>US</strong>.
+        <br><br>
+        Tanuuuu, I want to stay forever with you,<br>
+        love you, annoy you, cherish you and grow with you.<br>
+        My choti micey…<br>
+        I just love you a lot, honeypie 🫶
+      </div>
+
+      <button class="yes" onclick="reaction()">SEE MY REACTION 🐶💃</button>
+    </div>
+  `;
+}
+
+function reaction(){
+  document.body.innerHTML = `
+    <div class="card">
+      <h1>MY REACTION 🐶💃</h1>
+      <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif"
+           style="width:250px; border-radius:20px; margin:20px 0;">
+      <h2>YAYYYY TANUUU IS MY VALENTINEEE 🥳❤️<br>YAYYYYYY 💃💖</h2>
+    </div>
+  `;
+}
+
+function moveNo(){
+  const btn=document.querySelector('.no');
+  btn.style.top=Math.random()*80+'%';
+  btn.style.left=Math.random()*80+'%';
+}
+</script>
+
+</body>
+</html>
